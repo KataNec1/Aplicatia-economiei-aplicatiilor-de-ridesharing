@@ -2,7 +2,7 @@
 
 Aplicație web interactivă care explică lucrarea **„Economia platformelor de ride-hailing: Bolt și Uber prin prisma cererii și ofertei”**. În loc de teorie, fiecare capitol e un mic laborator: miști un slider sau apeși un buton și vezi efectul economic.
 
-**Aplicația online:** https://NUMELE-CONTULUI.github.io/economia-bolt-uber/ *(se completează după publicare)*
+**Aplicația online:** https://katanec1.github.io/Aplicatia-economiei-aplicatiilor-de-ridesharing/ *(se completează după publicare)*
 
 **Autori:** *Tugurel Denisa Ana Maria *, *Necula Darius Gabriel*. *Facultatea de Informatica Manageriala*, *Universitatea Romano-Americana *
 
