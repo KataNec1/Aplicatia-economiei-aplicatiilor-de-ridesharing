@@ -4,7 +4,7 @@ Aplicație web interactivă care explică lucrarea **„Economia platformelor de
 
 **Aplicația online:** https://NUMELE-CONTULUI.github.io/economia-bolt-uber/ *(se completează după publicare)*
 
-**Autori:** *[Nume Prenume]*, *[Nume Prenume]*. *[Facultatea]*, *[Universitatea]*
+**Autori:** *Tugurel Denisa Ana Maria *, *Necula Darius Gabriel*. *Facultatea de Informatica Manageriala*, *Universitatea Romano-Americana *
 
 ---
 
@@ -91,4 +91,4 @@ Toate sunt gratuite și open-source. Aplicația nu are server sau bază de date 
 
 ---
 
-*Codul a fost generat cu asistență AI (Microsoft Copilot), pornind de la lucrarea autorilor.*
+
